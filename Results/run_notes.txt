@@ -1,0 +1,7 @@
+Deep Learning Assignments 1–3: run-generated results
+Dataset: surajkumarjha1/fake-vs-real-medicine-datasets-images
+Class mapping: Fake=0, Real=1
+Split counts: {'Fake': {'train': 240, 'val': 167, 'test': 162}, 'Real': {'train': 421, 'val': 286, 'test': 287}, 'Total': {'train': 661, 'val': 453, 'test': 449}}
+All metrics below were computed on the held-out test split at threshold 0.50.
+AUC is ROC-AUC for Real class; Fake recall is the safety-relevant sensitivity.
+Results are from one seeded run and one provided dataset split; report uncertainty and avoid generalizing beyond this dataset.
