@@ -1,7 +1,4 @@
 # Study-Deep-Learning
-
----
-
 A simple collection of Deep Learning assignments by Muhammad Uzair. It contains Colab code, reports, screenshots, and results for image classification.
 
 ## Folder Structure
