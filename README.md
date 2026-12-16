@@ -8,7 +8,11 @@ Study-Deep-Learning/
 ├── Assignments/   Reports and screenshot PDFs
 ├── Notebook/      Combined Colab notebook
 ├── Results/       Graphs and model metrics
-├── Screenshots/   Assignment screenshots by number
+├── Screenshots/
+│   ├── A1/        Assignment 1 screenshots
+│   ├── A2/        Assignment 2 screenshots
+│   ├── A3/        Assignment 3 screenshots
+│   └── A4/        Assignment 4 research screenshots (Roboflow dataset)
 ├── README.md
 └── LICENSE
 ```
@@ -18,10 +22,12 @@ Study-Deep-Learning/
 1. [Assignment 1 report](Assignments/Assignment1.pdf) | [Screenshot PDF](Assignments/Assignment1Screenshots.pdf) | [Source screenshots](Screenshots/A1) | [Colab notebook](Notebook/Deep_Learning_Assignments_1_2_3_Colab.ipynb)
 2. [Assignment 2 report](Assignments/Assignment2.pdf) | [Screenshot PDF](Assignments/Assignment2Screenshots.pdf) | [Source screenshots](Screenshots/A2) | [Colab notebook](Notebook/Deep_Learning_Assignments_1_2_3_Colab.ipynb)
 3. [Assignment 3 report](Assignments/Assignment3.pdf) | [Screenshot PDF](Assignments/Assignment3Screenshots.pdf) | [Source screenshots](Screenshots/A3) | [Colab notebook](Notebook/Deep_Learning_Assignments_1_2_3_Colab.ipynb)
+4. [Assignment 4 screenshot PDF](Assignments/Assignment4Screenshot.pdf) | [Source screenshots](Screenshots/A4)
 
 ## Dataset
 
 - [Fake vs Real Medicine Dataset](https://www.kaggle.com/datasets/surajkumarjha1/fake-vs-real-medicine-datasets-images)
+- Assignment 4 research uses a separate dataset: [Counterfeit Medicine Detection](https://universe.roboflow.com/harshini-t-g-r/counterfeit_med_detection)
 
 ## Credits and References
 
